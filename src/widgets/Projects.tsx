@@ -22,6 +22,22 @@ type ProjectCardProps = {
 const ProjectCard = React.forwardRef<HTMLDivElement, ProjectCardProps>(
   ({ project, index, className }, ref) => {
     const [imageError, setImageError] = React.useState(false);
+    const [isExpanded, setIsExpanded] = React.useState(false);
+    const [isTruncated, setIsTruncated] = React.useState(false);
+    const descriptionRef = React.useRef<HTMLParagraphElement>(null);
+
+    // Descriptions are clamped to two lines; only offer the toggle when the text actually overflows.
+    React.useEffect(() => {
+      const element = descriptionRef.current;
+      if (!element || isExpanded) return undefined;
+
+      const measure = () => setIsTruncated(element.scrollHeight - element.clientHeight > 1);
+      measure();
+
+      const observer = new ResizeObserver(measure);
+      observer.observe(element);
+      return () => observer.disconnect();
+    }, [isExpanded, project.description]);
 
     return (
       <motion.div
@@ -89,9 +105,23 @@ const ProjectCard = React.forwardRef<HTMLDivElement, ProjectCardProps>(
               <span className="text-sm font-mono text-muted">{project.year}</span>
             </div>
 
-            <p className="text-muted text-sm mb-4 line-clamp-2">
+            <p
+              ref={descriptionRef}
+              className={cn('mb-4 text-sm text-muted', !isExpanded && 'line-clamp-2')}
+            >
               {project.description}
             </p>
+
+            {isTruncated && (
+              <button
+                type="button"
+                onClick={() => setIsExpanded((value) => !value)}
+                aria-expanded={isExpanded}
+                className="mb-4 -mt-2 block font-mono text-xs font-medium text-accent-1 transition-colors hover:text-accent-2"
+              >
+                {isExpanded ? 'Read less' : 'Read more'}
+              </button>
+            )}
 
             <div className="flex flex-wrap gap-2">
               {project.tags.slice(0, 10).map((tag) => (
