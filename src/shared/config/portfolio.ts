@@ -23,6 +23,11 @@ export const portfolioData: PortfolioData = PortfolioSchema.parse({
         'Production web applications built with React, TypeScript, and Next.js, backed by Node.js, Express, and relational databases.',
     },
     {
+      title: 'AI Automations & Workflows',
+      description:
+        'Practical AI integrations — LLM assistants, RAG-backed knowledge tools, and automated workflows that remove manual steps from day-to-day operations.',
+    },
+    {
       title: 'API & Data Architecture',
       description:
         'REST services, Prisma schemas, and normalized data models designed around clear contracts, data integrity, and predictable queries.',

@@ -53,7 +53,7 @@ export const About: React.FC = () => {
               <h3 className="font-mono text-xs uppercase tracking-[0.2em] text-subtle">
                 What I Do
               </h3>
-              <div className="mt-5 grid gap-4 sm:grid-cols-3">
+              <div className="mt-5 grid gap-4 sm:grid-cols-2">
                 {portfolioData.focusAreas.map((area, index) => (
                   <motion.div
                     key={area.title}
