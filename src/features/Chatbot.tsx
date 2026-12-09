@@ -6,6 +6,7 @@
 
 import React, { useState, useRef, useEffect, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { portfolioData } from '@/shared/config';
 
 interface Message {
   id: string;
@@ -56,7 +57,11 @@ export const Chatbot: React.FC = () => {
     const lowerMsg = userMessage.toLowerCase();
     
     if (lowerMsg.includes('project') || lowerMsg.includes('work')) {
-      return "I've worked on several exciting projects including AgriGrid (agricultural intelligence platform), TaskFlow (project management tool), AttendEase (event management), Primestone Real Estate, and AfriArch (architectural visualization). Check out the Projects section for more details!";
+      const featuredTitles = portfolioData.projects
+        .filter((project) => project.featured)
+        .map((project) => project.title);
+      const highlighted = featuredTitles.slice(0, 6).join(', ');
+      return `I've shipped ${portfolioData.projects.length} projects, including ${highlighted}, and more. Check out the Projects section for the full list with demos and case details!`;
     }
     
     if (lowerMsg.includes('skill') || lowerMsg.includes('tech') || lowerMsg.includes('stack')) {
