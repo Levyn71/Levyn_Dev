@@ -82,7 +82,6 @@ export const portfolioData: PortfolioData = PortfolioSchema.parse({
       tags: ['React', 'Node.js', 'PostgreSQL', 'Python', 'Tailwind', 'Data Analytics', 'AI & ML'],
       links: {
         demo: 'https://agrigrid.vercel.app/',
-        github: 'https://github.com/levyn/agrigrid',
       },
       featured: true,
       year: 2025,
@@ -95,7 +94,6 @@ export const portfolioData: PortfolioData = PortfolioSchema.parse({
       tags: ['HTML', 'CSS', 'JavaScript', 'MySQL', 'Mapbox', 'PHP'],
       links: {
         demo: 'https://primestonerealestate.netlify.app/',
-        github: 'https://github.com/levyn/primestone',
       },
       featured: true,
       year: 2025,
@@ -109,7 +107,6 @@ export const portfolioData: PortfolioData = PortfolioSchema.parse({
       tags: ['React', 'TypeScript', 'Next.js', 'PostgreSQL', 'TailwindCSS', 'AI Automation'],
       links: {
         demo: 'https://mwangaza-crm.vercel.app/',
-        github: 'https://github.com/Levyn71/mwangaza-crm',
       },
       featured: true,
       year: 2026,
@@ -123,7 +120,6 @@ export const portfolioData: PortfolioData = PortfolioSchema.parse({
       tags: ['React', 'TypeScript', 'Next.js', 'Node.js', 'PostgreSQL', 'TailwindCSS', 'Clerk Auth'],
       links: {
         demo: 'https://ecoprint-operations-hub.vercel.app/',
-        github: 'https://github.com/Levyn71/ecoprint-erp',
       },
       featured: true,
       year: 2026,
@@ -137,7 +133,6 @@ export const portfolioData: PortfolioData = PortfolioSchema.parse({
       tags: ['React', 'TypeScript', 'Next.js', 'TailwindCSS', 'MySQL', 'PDF'],
       links: {
         demo: 'https://instant-quote-beta.vercel.app/',
-        github: 'https://github.com/Levyn71/instant-quote',
       },
       featured: true,
       year: 2026,
@@ -161,7 +156,6 @@ export const portfolioData: PortfolioData = PortfolioSchema.parse({
       ],
       links: {
         demo: 'https://boutiqueai.vercel.app/',
-        github: 'https://github.com/Levyn71/boutique-ai',
       },
       featured: true,
       year: 2026,
@@ -175,7 +169,6 @@ export const portfolioData: PortfolioData = PortfolioSchema.parse({
       tags: ['React', 'Next.js', 'TypeScript', 'Python', 'TailwindCSS', 'RAG', 'LLM'],
       links: {
         demo: 'https://ella-personal-assistant.vercel.app/login',
-        github: 'https://github.com/Levyn71/ella-ai',
       },
       featured: true,
       year: 2026,
@@ -189,7 +182,6 @@ export const portfolioData: PortfolioData = PortfolioSchema.parse({
       tags: ['React', 'TypeScript', 'Next.js', 'Laravel', 'MySQL', 'TailwindCSS'],
       links: {
         demo: 'https://swa-mall.vercel.app/',
-        github: 'https://github.com/Levyn71/swamall',
       },
       featured: true,
       year: 2026,
@@ -202,7 +194,6 @@ export const portfolioData: PortfolioData = PortfolioSchema.parse({
       tags: ['React', 'TypeScript', 'Next.js', 'Node.js', 'PostgreSQL', 'TailwindCSS', 'Geofencing'],
       links: {
         demo: 'https://attendease-demo.vercel.app',
-        github: 'https://github.com/levyn/attendease',
       },
       featured: true,
       year: 2026,
@@ -215,7 +206,6 @@ export const portfolioData: PortfolioData = PortfolioSchema.parse({
       tags: ['React', 'Three.js', 'Node.js', 'PostgreSQL', 'Tailwind'],
       links: {
         demo: 'https://afriarch-demo.vercel.app',
-        github: 'https://github.com/levyn/afriarch',
       },
       featured: true,
       year: 2025,
@@ -228,7 +218,6 @@ export const portfolioData: PortfolioData = PortfolioSchema.parse({
       tags: ['React', 'PHP', 'MySQL', 'Socket.io', 'TailwindCSS'],
       links: {
         demo: 'https://taskflow-demo.vercel.app',
-        github: 'https://github.com/levyn/taskflow',
       },
       featured: true,
       year: 2026,
