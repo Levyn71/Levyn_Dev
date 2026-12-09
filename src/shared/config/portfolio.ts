@@ -35,30 +35,38 @@ export const portfolioData: PortfolioData = PortfolioSchema.parse({
   ],
   skills: [
     // Frontend
-    { name: 'React', level: 95, category: 'frontend', color: '#61DAFB' },
-    { name: 'TypeScript', level: 92, category: 'frontend', color: '#3178C6' },
-    { name: 'Next.js', level: 88, category: 'frontend', color: '#fff' },
+    { name: 'React', level: 92, category: 'frontend', color: '#61DAFB' },
+    { name: 'TypeScript', level: 90, category: 'frontend', color: '#3178C6' },
+    { name: 'Next.js', level: 84, category: 'frontend', color: '#fff' },
     { name: 'Tailwind CSS', level: 90, category: 'frontend', color: '#38BDF8' },
-    { name: 'Framer Motion', level: 85, category: 'frontend', color: '#fff' },
-    // 3D & Graphics
-    { name: 'Three.js', level: 90, category: '3d', color: '#fff' },
-    { name: 'React Three Fiber', level: 88, category: '3d', color: '#fff' },
-    { name: 'GLSL Shaders', level: 82, category: '3d', color: '#fff' },
-    { name: 'Blender', level: 75, category: '3d', color: '#F5792A' },
-    { name: 'WebGL', level: 85, category: '3d', color: '#fff' },
     // Backend
-    { name: 'Node.js', level: 80, category: 'backend', color: '#339933' },
-    { name: 'PostgreSQL', level: 75, category: 'backend', color: '#4169E1' },
-    { name: 'GraphQL', level: 78, category: 'backend', color: '#E10098' },
-    { name: 'Prisma', level: 82, category: 'backend', color: '#fff' },
+    { name: 'Node.js', level: 88, category: 'backend', color: '#339933' },
+    { name: 'Laravel', level: 82, category: 'backend', color: '#FF2D20' },
+    { name: 'MySQL', level: 85, category: 'backend', color: '#4479A1' },
+    { name: 'PostgreSQL', level: 82, category: 'backend', color: '#4169E1' },
+    { name: 'Prisma', level: 88, category: 'backend', color: '#fff' },
+    // AI & Emerging Workflow
+    { name: 'AI Automation', level: 85, category: 'ai', color: '#6366F1' },
+    { name: 'Generative AI Workflows', level: 84, category: 'ai', color: '#A855F7' },
+    { name: 'Agentic Coding', level: 82, category: 'ai', color: '#06B6D4' },
+    { name: 'LLMs', level: 85, category: 'ai', color: '#F472B6' },
+    { name: 'Prompt Engineering', level: 87, category: 'ai', color: '#FB923C' },
+    { name: 'RAG', level: 78, category: 'ai', color: '#38BDF8' },
+    { name: 'Knowledge Base', level: 80, category: 'ai', color: '#22D3EE' },
     // Design
     { name: 'Figma', level: 88, category: 'design', color: '#F24E1E' },
-    { name: 'Adobe Creative Suite', level: 70, category: 'design', color: '#FF0000' },
-    // Tools
+    { name: 'Adobe Creative Suite', level: 78, category: 'design', color: '#FF0000' },
+    // Deployment & Tools
     { name: 'Git', level: 90, category: 'tools', color: '#F05032' },
-    { name: 'Docker', level: 75, category: 'tools', color: '#2496ED' },
+    { name: 'GitHub', level: 90, category: 'tools', color: '#fff' },
+    { name: 'Docker', level: 80, category: 'tools', color: '#2496ED' },
     { name: 'Vite', level: 88, category: 'tools', color: '#646CFF' },
-    { name: 'GSAP', level: 85, category: 'tools', color: '#88CE02' },
+    { name: 'Vercel', level: 88, category: 'tools', color: '#fff' },
+    { name: 'Railway', level: 82, category: 'tools', color: '#A855F7' },
+    { name: 'Render', level: 85, category: 'tools', color: '#46E3B7' },
+    { name: 'Cloudflare', level: 85, category: 'tools', color: '#F38020' },
+    { name: 'Clerk', level: 81, category: 'tools', color: '#6C47FF' },
+    { name: 'Better Auth', level: 81, category: 'tools', color: '#fff' },
   ],
   projects: [
     {

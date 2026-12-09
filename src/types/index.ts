@@ -14,7 +14,7 @@ import { z } from 'zod';
 export const SkillSchema = z.object({
   name: z.string(),
   level: z.number().min(0).max(100),
-  category: z.enum(['frontend', 'backend', '3d', 'design', 'tools']),
+  category: z.enum(['frontend', 'backend', 'ai', 'design', 'tools']),
   icon: z.string().optional(),
   color: z.string().optional(),
 });

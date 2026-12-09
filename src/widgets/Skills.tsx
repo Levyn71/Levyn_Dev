@@ -21,12 +21,12 @@ interface CategoryMeta {
 const CATEGORY_META: Record<SkillCategory, CategoryMeta> = {
   frontend: { label: 'Frontend', color: 'bg-accent-1' },
   backend: { label: 'Backend', color: 'bg-emerald-400' },
-  '3d': { label: '3D & Graphics', color: 'bg-violet-500' },
+  ai: { label: 'AI & Emerging Workflow', color: 'bg-accent-2' },
   design: { label: 'Design', color: 'bg-amber-400' },
-  tools: { label: 'Tools', color: 'bg-slate-400' },
+  tools: { label: 'Deployment & Tools', color: 'bg-slate-400' },
 };
 
-const CATEGORY_ORDER: SkillCategory[] = ['frontend', 'backend', '3d', 'design', 'tools'];
+const CATEGORY_ORDER: SkillCategory[] = ['frontend', 'backend', 'ai', 'design', 'tools'];
 
 const SKILLS_BY_CATEGORY = portfolioData.skills.reduce((acc, skill) => {
   if (!acc[skill.category]) acc[skill.category] = [];
@@ -147,7 +147,7 @@ export const Skills: React.FC = () => {
               category={category}
               skills={SKILLS_BY_CATEGORY[category]}
               delay={index * 0.08}
-              className={index < 2 ? 'lg:col-span-3' : 'lg:col-span-2'}
+              className={index < CATEGORIES.length - 1 ? 'lg:col-span-2' : 'lg:col-span-4'}
             />
           ))}
         </div>
