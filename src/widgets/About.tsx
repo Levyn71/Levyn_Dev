@@ -27,34 +27,49 @@ export const About: React.FC = () => {
       <div className="relative mx-auto max-w-7xl">
         <SectionHeading
           title="About Me"
-          subtitle="Get to know the person behind the code"
+          subtitle="Software developer building reliable, high-performance web applications from API to interface"
           index={1}
         />
 
         <div ref={ref} className="grid items-start gap-10 md:gap-12 lg:grid-cols-12 lg:gap-16">
           {/* Bio */}
-          <div className="space-y-5 md:space-y-6 lg:col-span-7">
-            {portfolioData.bio.map((paragraph, index) => (
-              <motion.p
-                key={index}
-                initial={{ opacity: 0, y: 20 }}
-                animate={isInView ? { opacity: 1, y: 0 } : {}}
-                transition={{ duration: 0.6, delay: index * 0.12 }}
-                className="text-base leading-relaxed text-muted md:text-lg"
-              >
-                {paragraph}
-              </motion.p>
-            ))}
+          <div className="lg:col-span-7">
+            <div className="space-y-5 md:space-y-6">
+              {portfolioData.bio.map((paragraph, index) => (
+                <motion.p
+                  key={index}
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={isInView ? { opacity: 1, y: 0 } : {}}
+                  transition={{ duration: 0.6, delay: index * 0.12 }}
+                  className="text-base leading-relaxed text-muted md:text-lg"
+                >
+                  {paragraph}
+                </motion.p>
+              ))}
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={isInView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.6, delay: 0.45 }}
-              className="flex items-center gap-3 pt-2"
-            >
-              <span className="h-px w-10 bg-accent-1" />
-              <span className="font-mono text-sm text-accent-1">{portfolioData.role}</span>
-            </motion.div>
+            {/* Focus areas */}
+            <div className="mt-10 md:mt-12">
+              <h3 className="font-mono text-xs uppercase tracking-[0.2em] text-subtle">
+                What I Do
+              </h3>
+              <div className="mt-5 grid gap-4 sm:grid-cols-3">
+                {portfolioData.focusAreas.map((area, index) => (
+                  <motion.div
+                    key={area.title}
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={isInView ? { opacity: 1, y: 0 } : {}}
+                    transition={{ duration: 0.5, delay: 0.25 + index * 0.08 }}
+                    className="rounded-xl border border-border bg-surface/40 p-5 backdrop-blur-sm transition-colors duration-200 hover:border-accent-1/30"
+                  >
+                    <h4 className="font-display text-base font-semibold text-content">
+                      {area.title}
+                    </h4>
+                    <p className="mt-2 text-sm leading-relaxed text-muted">{area.description}</p>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
           </div>
 
           {/* Profile card */}
@@ -75,7 +90,9 @@ export const About: React.FC = () => {
                 <h3 className="font-display text-2xl font-semibold text-content">
                   {portfolioData.name}
                 </h3>
-                <p className="mt-1 font-mono text-sm text-muted">Creative Developer</p>
+                <p className="mt-1.5 max-w-[16rem] font-mono text-sm leading-relaxed text-muted">
+                  {portfolioData.role}
+                </p>
 
                 <div className="my-6 h-px w-full bg-border" />
 

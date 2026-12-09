@@ -59,6 +59,11 @@ export const EventSchema = z.object({
   year: z.number(),
 });
 
+export const FocusAreaSchema = z.object({
+  title: z.string(),
+  description: z.string(),
+});
+
 export const SocialLinkSchema = z.object({
   platform: z.enum(['github', 'linkedin', 'twitter', 'dribbble', 'email']),
   url: z.string().url(),
@@ -71,6 +76,7 @@ export const PortfolioSchema = z.object({
   roles: z.array(z.string()).min(1),
   tagline: z.string(),
   bio: z.array(z.string()),
+  focusAreas: z.array(FocusAreaSchema).min(1),
   skills: z.array(SkillSchema),
   projects: z.array(ProjectSchema),
   experience: z.array(ExperienceSchema),
@@ -91,6 +97,7 @@ export type Project = z.infer<typeof ProjectSchema>;
 export type Experience = z.infer<typeof ExperienceSchema>;
 export type Event = z.infer<typeof EventSchema>;
 export type SocialLink = z.infer<typeof SocialLinkSchema>;
+export type FocusArea = z.infer<typeof FocusAreaSchema>;
 export type PortfolioData = z.infer<typeof PortfolioSchema>;
 
 // ============================================================================

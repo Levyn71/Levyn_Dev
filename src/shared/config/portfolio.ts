@@ -8,13 +8,30 @@ import { PortfolioSchema, type PortfolioData } from '@/types';
 
 export const portfolioData: PortfolioData = PortfolioSchema.parse({
   name: 'Levyn Benjamin',
-  role: 'Software Developer, Product Designer & Tech Entrepreneur',
+  role: 'Software Developer & Full-Stack Engineer',
   roles: ['Software Developer', 'Product Designer', '& Tech Entrepreneur'],
   tagline: 'Crafting immersive digital experiences at the intersection of code and design',
   bio: [
-    'I am a creative developer specializing in building immersive web experiences that push the boundaries of what\'s possible in the browser. With expertise in Three.js, React, and modern web technologies, I transform ideas into interactive realities.',
-    'My approach combines technical precision with artistic vision. Whether it\'s creating complex 3D visualizations, developing interactive data experiences, or building performant web applications, I bring a unique perspective that bridges design and engineering.',
-    'When I\'m not coding, you\'ll find me exploring generative art, experimenting with shaders, or contributing to open-source projects that advance the web graphics community.',
+    "I'm a software developer who builds web applications end to end — from data models and APIs through to the interfaces people actually use. My core stack is React, TypeScript, and Next.js on the front end, with Node.js, Express, and relational databases such as PostgreSQL and MySQL behind it.",
+    "I work across the full development lifecycle: clarifying requirements, designing the architecture and schema, implementing features, reviewing and debugging, then shipping through structured Git workflows. I optimize for performance, accessible interfaces, and modular code that stays maintainable long after launch.",
+    "Alongside product work, I specialize in interactive 3D and WebGL — Three.js, React Three Fiber, and custom shaders — which I've applied to architectural visualization, real-time data experiences, and e-commerce configurators. I'm currently freelancing remotely and open to full-stack engineering roles and product collaborations.",
+  ],
+  focusAreas: [
+    {
+      title: 'Full-Stack Development',
+      description:
+        'Production web applications built with React, TypeScript, and Next.js, backed by Node.js, Express, and relational databases.',
+    },
+    {
+      title: 'API & Data Architecture',
+      description:
+        'REST services, Prisma schemas, and normalized data models designed around clear contracts, data integrity, and predictable queries.',
+    },
+    {
+      title: 'Product & Delivery',
+      description:
+        'Requirements to release — interfaces designed in Figma, built with Tailwind CSS, verified in the browser, and versioned with Git.',
+    },
   ],
   skills: [
     // Frontend
