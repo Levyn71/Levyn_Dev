@@ -236,7 +236,7 @@ export const portfolioData: PortfolioData = PortfolioSchema.parse({
       company: 'Freelancer',
       location: 'Remote',
       period: {
-        start: '2024-09',
+        start: '2025-01',
         current: true,
       },
       description: [
@@ -249,6 +249,22 @@ export const portfolioData: PortfolioData = PortfolioSchema.parse({
         'Utilized Git and GitHub for version control, collaboration, and structured code management',
       ],
       technologies: ['React', 'Node.js', 'TypeScript', 'Next.js', 'MySQL'],
+    },
+    {
+      id: 'edu-1',
+      role: 'Information Technology',
+      company: 'Kenya Methodist University',
+      location: 'Kenya',
+      period: {
+        start: '2023-09',
+        end: '2026-12',
+        current: false,
+      },
+      description: [
+        'Undergraduate studies in Information Technology covering software engineering, databases, networking, and systems analysis',
+        'Applied coursework to real delivery work, building and shipping web applications for clients alongside my freelance practice',
+      ],
+      technologies: ['Software Engineering', 'Databases', 'Networking', 'Systems Analysis'],
     },
   ],
   events: [
