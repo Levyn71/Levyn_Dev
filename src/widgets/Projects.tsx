@@ -53,29 +53,31 @@ const ProjectCard = React.forwardRef<HTMLDivElement, ProjectCardProps>(
               </div>
             )}
 
-            {/* Hover overlay */}
-            <div className="absolute inset-0 bg-accent-1/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4">
-              {project.links.demo && (
-                <a
-                  href={project.links.demo}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="px-4 py-2 bg-white text-accent-1-dark rounded-lg font-medium hover:bg-slate-100 transition-colors"
-                >
-                  View Demo
-                </a>
-              )}
-              {project.links.github && (
-                <a
-                  href={project.links.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="px-4 py-2 border border-white text-white rounded-lg font-medium hover:bg-white/10 transition-colors"
-                >
-                  GitHub
-                </a>
-              )}
-            </div>
+            {/* Hover overlay — only shown when the project has a link to visit */}
+            {(project.links.demo || project.links.github) && (
+              <div className="absolute inset-0 bg-accent-1/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4">
+                {project.links.demo && (
+                  <a
+                    href={project.links.demo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-4 py-2 bg-white text-accent-1-dark rounded-lg font-medium hover:bg-slate-100 transition-colors"
+                  >
+                    View Demo
+                  </a>
+                )}
+                {project.links.github && (
+                  <a
+                    href={project.links.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-4 py-2 border border-white text-white rounded-lg font-medium hover:bg-white/10 transition-colors"
+                  >
+                    GitHub
+                  </a>
+                )}
+              </div>
+            )}
           </div>
 
           {/* Project info */}
@@ -92,7 +94,7 @@ const ProjectCard = React.forwardRef<HTMLDivElement, ProjectCardProps>(
             </p>
 
             <div className="flex flex-wrap gap-2">
-              {project.tags.slice(0, 8).map((tag) => (
+              {project.tags.slice(0, 10).map((tag) => (
                 <Badge key={tag} variant="outline" size="sm">
                   {tag}
                 </Badge>
